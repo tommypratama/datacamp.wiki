@@ -1,5 +1,3 @@
-## List DataCamp  Projects
-
 Di mana Kursus mengajarkan Anda keterampilan ilmu data baru dan Mode Praktik membantu Anda mempertajamnya, membangun Proyek memberi Anda pengalaman memecahkan masalah di dunia nyata.
 
 Dirancang oleh instruktur ahli, Proyek DataCamp adalah langkah penting dalam perjalanan Anda untuk menjadi fasih data dan membantu Anda membangun portofolio ilmu data Anda.
